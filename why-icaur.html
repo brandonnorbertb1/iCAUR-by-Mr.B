@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="iCAUR by Mr.B — independent iCAUR vehicle enquiries and appointments in Malaysia."><title>Why iCAUR | iCAUR by Mr.B</title><style>
+:root{--ink:#101114;--muted:#666a73;--paper:#f5f5f2;--white:#fff;--line:#dedfdc;--accent:#b9c4cf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.top{background:#111;color:#fff;font-size:12px;letter-spacing:.12em;text-align:center;padding:9px}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.08em;font-size:18px}.brand small{display:block;font-size:9px;letter-spacing:.24em;color:#737780;font-weight:500}.links{display:flex;gap:22px;flex-wrap:wrap;font-size:13px}.links a:hover,.links a.active{border-bottom:2px solid #111;padding-bottom:5px}
+.hero{background:linear-gradient(120deg,#101216,#30343a);color:#fff;padding:90px 0 84px;min-height:440px;display:flex;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:.2em;font-size:11px;color:#c2ccd5}.hero h1{font-size:clamp(40px,7vw,76px);line-height:1.02;letter-spacing:-.05em;max-width:780px;margin:18px 0}.hero p{max-width:570px;color:#d5d8dc;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:13px 20px;border:1px solid #fff;font-size:12px;letter-spacing:.1em;text-transform:uppercase}.btn.light{background:#fff;color:#111}.btn.dark{background:#111;color:#fff;border-color:#111}.section{padding:68px 0}.section h2{font-size:clamp(28px,4vw,44px);letter-spacing:-.04em;line-height:1.1;margin:8px 0 18px}.kicker{text-transform:uppercase;letter-spacing:.18em;color:#707680;font-size:11px}.intro{max-width:680px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.tile{background:#fff;border:1px solid var(--line);padding:25px;min-height:170px}.tile h3{margin:8px 0;font-size:22px}.tile p{color:var(--muted);font-size:14px}.vehicle-art{height:130px;background:linear-gradient(135deg,#dfe2e4,#aeb5bb);display:flex;align-items:center;justify-content:center;color:#252a30;font-size:28px;font-weight:800;letter-spacing:.08em;margin:-25px -25px 20px}.band{background:#e7e9e9}.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.panel{background:#fff;padding:30px;border:1px solid var(--line)}label{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin:14px 0 6px}input,select,textarea{width:100%;padding:13px;border:1px solid #cfd1d2;background:#fff;font:inherit}textarea{min-height:110px}.note{font-size:12px;color:#737780}.footer{background:#111;color:#ddd;padding:30px 0;font-size:12px}.footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.pagehead{background:#171a1f;color:#fff;padding:55px 0}.pagehead h1{font-size:clamp(36px,6vw,60px);margin:6px 0;letter-spacing:-.04em}
+@media(max-width:720px){.nav{align-items:flex-start;padding:16px 0;flex-direction:column}.links{gap:13px;font-size:12px}.hero{padding:65px 0;min-height:390px}.grid,.split{grid-template-columns:1fr}.section{padding:48px 0}.tile{min-height:unset}}
+
+</style></head><body>
+<div class="top">INDEPENDENT iCAUR SALES CONSULTANT · MALAYSIA</div>
+<header><div class="wrap nav"><a class="brand" href="index.html">iCAUR BY MR.B<small>PERSONAL AUTOMOTIVE CONSULTANCY</small></a>
+<nav class="links"><a href="index.html">Home</a><a href="vehicles.html">Vehicles</a><a class="active" href="why-icaur.html">Why iCAUR</a><a href="about.html">About Mr.B</a><a href="contact.html">Contact</a></nav></div></header>
+
+<main><section class="pagehead"><div class="wrap"><div class="kicker">The brand</div><h1>Why explore iCAUR?</h1><p>Design, technology and a new approach to electric mobility.</p></div></section><section class="section"><div class="wrap"><div class="split"><div><div class="kicker">Explore with context</div><h2>Understand the car beyond the brochure.</h2><p class="intro">Choosing a vehicle is about more than a list of specifications. Consider your daily use, charging routine, comfort, safety features, ownership needs and budget.</p></div><div class="panel"><h3>What we can discuss</h3><p>• Model and variant differences<br>• EV ownership and charging basics<br>• Driver assistance and safety features<br>• Practicality for your lifestyle<br>• Viewing and test-drive arrangements</p></div></div></div></section></main>
+
+<footer class="footer"><div class="wrap"><span>© <span id="year"></span> iCAUR by Mr.B</span><span>Independent sales consultancy · Not the manufacturer or official corporate website</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script><script>
+// Replace the placeholder with your WhatsApp number in international format, digits only.
+// Malaysia example: 60123456789 (do not include +, spaces or hyphens).
+const WHATSAPP_NUMBER = "601XXXXXXXX";
+function whatsappLink(message){
+  return "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+}
+document.querySelectorAll("[data-whatsapp]").forEach(el=>{
+  el.href=whatsappLink("Hi Mr.B, I would like to enquire about iCAUR vehicles.");
+  el.target="_blank"; el.rel="noopener";
+});
+const form=document.querySelector("#booking-form");
+if(form) form.addEventListener("submit",e=>{
+  e.preventDefault();
+  const d=new FormData(form);
+  const msg=`Hello Mr.B, I would like to arrange an appointment.\\nName: ${d.get("name")}\\nPhone: ${d.get("phone")}\\nModel: ${d.get("model")}\\nPreferred date: ${d.get("date")}\\nPreferred time: ${d.get("time")}\\nMessage: ${d.get("message")||"-"}`;
+  if(WHATSAPP_NUMBER.includes("X")){alert("Please add your WhatsApp number in assets/script.js first.");return;}
+  window.open(whatsappLink(msg),"_blank","noopener");
+});
+
+</script>
+</body></html>
