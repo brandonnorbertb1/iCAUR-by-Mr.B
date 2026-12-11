@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101112">
-  <meta name="description" content="Request your iCAUR vehicle booking with Mr.B at iCAUR Petaling Jaya.">
+  <meta name="description" content="Request your iCAUR vehicle booking with Mr.B at iCAUR Petaling Jaya – KLGM.">
   <title>Book Your iCAUR | Mr.B</title>
   <style>
     :root {
@@ -126,7 +126,7 @@
 
   <section class="hero">
     <div class="wrap">
-      <div class="eyebrow">iCAUR by Mr.B · iCAUR Petaling Jaya</div>
+      <div class="eyebrow">iCAUR by Mr.B · iCAUR Petaling Jaya – KLGM</div>
       <h1>YOUR NEXT ADVENTURE<br><span>STARTS HERE.</span></h1>
       <p>Tell me which iCAUR you are interested in. Submit a booking request for available models, or an enquiry for the iCAUR V27, directly to me on WhatsApp.</p>
       <div class="hero-note"><span class="dot"></span> Personal confirmation before any payment · No online payment</div>
@@ -154,11 +154,15 @@
             </div>
             <div class="field">
               <label for="exterior">Preferred exterior colour</label>
-              <input id="exterior" name="exterior" placeholder="Your preferred colour">
+              <select id="exterior" name="exterior">
+                <option value="" selected disabled>Select exterior colour</option>
+              </select>
             </div>
             <div class="field">
               <label for="interior">Preferred interior colour</label>
-              <input id="interior" name="interior" placeholder="If you have a preference">
+              <select id="interior" name="interior">
+                <option value="Black" selected>Black (Only Option)</option>
+              </select>
             </div>
           </div>
         </section>
@@ -184,6 +188,21 @@
         <section class="section">
           <div class="section-head"><span class="number">03</span><h2>Purchase preferences</h2></div>
           <div class="grid">
+            <div class="field">
+              <label for="buyerType">Purchasing as *</label>
+              <select id="buyerType" name="buyerType" required>
+                <option value="Individual" selected>Individual</option>
+                <option value="Company">Company</option>
+              </select>
+            </div>
+            <div class="field" id="companyNameField" hidden>
+              <label for="companyName">Company name *</label>
+              <input id="companyName" name="companyName" autocomplete="organization" placeholder="Registered company name">
+            </div>
+            <div class="field" id="companyRegField" hidden>
+              <label for="companyReg">Company registration number</label>
+              <input id="companyReg" name="companyReg" placeholder="SSM registration number (if available)">
+            </div>
             <div class="field">
               <label for="payment">Payment preference</label>
               <select id="payment" name="payment">
@@ -248,7 +267,7 @@
         </ul>
         <div class="contact">
           <strong>Brandon · Mr.B</strong>
-          <span style="color:var(--muted);font-size:.88rem">iCAUR Petaling Jaya</span><br>
+          <span style="color:var(--muted);font-size:.88rem">iCAUR Petaling Jaya – KLGM</span><br>
           <span style="color:var(--muted);font-size:.88rem">WhatsApp: +60 12-252 3300</span>
         </div>
       </aside>
@@ -267,13 +286,48 @@
     const error = document.getElementById('formError');
     const submitButton = document.getElementById('submitButton');
     const modelSelect = document.getElementById('model');
+    const exteriorSelect = document.getElementById('exterior');
+    const buyerType = document.getElementById('buyerType');
+    const companyNameField = document.getElementById('companyNameField');
+    const companyRegField = document.getElementById('companyRegField');
+    const companyName = document.getElementById('companyName');
 
-    function updateSubmitLabel() {
-      submitButton.textContent = modelSelect.value.startsWith('iCAUR V27')
+    function updateModelOptions() {
+      const model = modelSelect.value;
+      const colours = model === 'iCAUR 03'
+        ? ['White', 'Grey', 'Black']
+        : model === 'iCAUR V23'
+          ? ['White', 'Silver', 'Black', 'Orange']
+          : model.startsWith('iCAUR V27')
+            ? ['Colour options to be confirmed']
+            : [];
+
+      exteriorSelect.innerHTML = '<option value="" selected disabled>Select exterior colour</option>';
+      colours.forEach((colour) => {
+        const option = document.createElement('option');
+        option.value = colour;
+        option.textContent = colour;
+        exteriorSelect.appendChild(option);
+      });
+
+      submitButton.textContent = model.startsWith('iCAUR V27')
         ? 'SEND V27 ENQUIRY VIA WHATSAPP ↗'
         : 'SEND BOOKING REQUEST VIA WHATSAPP ↗';
     }
-    modelSelect.addEventListener('change', updateSubmitLabel);
+    modelSelect.addEventListener('change', updateModelOptions);
+
+    function updateBuyerFields() {
+      const isCompany = buyerType.value === 'Company';
+      companyNameField.hidden = !isCompany;
+      companyRegField.hidden = !isCompany;
+      companyName.required = isCompany;
+      if (!isCompany) {
+        companyName.value = '';
+        document.getElementById('companyReg').value = '';
+      }
+    }
+    buyerType.addEventListener('change', updateBuyerFields);
+    updateBuyerFields();
 
     document.getElementById('year').textContent = new Date().getFullYear();
 
@@ -313,6 +367,9 @@
         'Email: ' + value('email'),
         '',
         'PURCHASE PREFERENCES',
+        'Purchasing as: ' + value('buyerType'),
+        'Company name: ' + (value('buyerType') === 'Company' ? value('companyName') : 'Not applicable'),
+        'Company registration number: ' + (value('buyerType') === 'Company' ? value('companyReg') : 'Not applicable'),
         'Payment: ' + value('payment'),
         'Trade-in: ' + value('tradein'),
         'Trade-in details: ' + (value('tradein') === 'Yes' ? value('tradeinDetails') : 'Not applicable'),
