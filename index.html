@@ -4,36 +4,209 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="iCAUR by Mr.B — explore iCAUR vehicles, arrange a test drive and speak directly with Brandon in Malaysia.">
-<meta name="theme-color" content="#f36b18">
+<meta name="theme-color" content="#101114">
 <title>iCAUR by Mr.B | Born to Play</title>
 <style>
-:root{--orange:#f36b18;--orange-dark:#d9530b;--ink:#101114;--paper:#f7f7f5;--white:#fff;--muted:#686b70;--line:#e5e5e2;--radius:20px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}.top{background:var(--ink);color:#fff;text-align:center;padding:9px 12px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}.site-header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.04em}.brand img{width:74px;height:48px;object-fit:contain;background:var(--orange);border-radius:7px}.brand-name{font-size:17px;line-height:1.1}.brand-name small{display:block;color:var(--muted);font-size:9px;letter-spacing:.16em;font-weight:700;margin-top:5px}.links{display:flex;align-items:center;gap:20px;font-size:13px;font-weight:700}.links a{padding:9px 0}.links a:hover,.links a.active{color:var(--orange);border-bottom:2px solid var(--orange)}.hero{background:var(--orange);color:#fff;overflow:hidden;position:relative}.hero-inner{padding:76px 0 82px;max-width:800px}.eyebrow,.kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800}.eyebrow{color:#fff3e9}.hero h1{font-size:clamp(44px,8vw,88px);line-height:.96;letter-spacing:-.065em;margin:20px 0;max-width:780px}.hero h1 span{color:var(--ink)}.hero p{font-size:clamp(16px,2vw,19px);max-width:590px;color:#fff8f2}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:13px 20px;border-radius:7px;border:1px solid transparent;font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;transition:.2s}.btn-primary{background:var(--ink);color:#fff}.btn-primary:hover{background:#292b30}.btn-outline{border-color:#fff;color:#fff}.btn-outline:hover{background:#fff;color:var(--ink)}.hero-note{margin-top:30px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#fff0e5}.section{padding:76px 0}.section-head{max-width:700px}.kicker{color:var(--orange-dark)}h2{font-size:clamp(30px,5vw,48px);line-height:1.05;letter-spacing:-.045em;margin:10px 0 16px}.intro{color:var(--muted);max-width:680px}.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.model-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,border-color .2s}.model-card:hover{transform:translateY(-4px);border-color:var(--orange)}.model-top{height:150px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.model-top:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #ffffff28;border-radius:50%;right:-45px;top:-75px}.model-top strong{font-size:36px;letter-spacing:-.05em}.model-body{padding:22px}.model-body h3{font-size:22px;margin:0 0 7px}.model-body p{font-size:14px;color:var(--muted);min-height:44px;margin:0 0 18px}.text-link{font-size:12px;font-weight:800;color:var(--orange-dark);letter-spacing:.08em;text-transform:uppercase}.feature-band{background:#111317;color:#fff}.feature-layout{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center}.feature-band .intro{color:#c5c7ca}.feature-list{display:grid;gap:12px}.feature-item{border:1px solid #ffffff26;border-radius:12px;padding:17px 18px}.feature-item strong{display:block;color:#fff}.feature-item span{font-size:13px;color:#bfc2c6}.cta-panel{background:var(--orange);color:#fff;border-radius:var(--radius);padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}.cta-panel h2{margin:0;font-size:clamp(27px,4vw,40px)}.cta-panel p{margin:8px 0 0;color:#fff4eb}.cta-panel .btn{background:#fff;color:var(--ink);white-space:nowrap}.footer{background:#090a0c;color:#c8c9cc;padding:32px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{color:#fff}.footer-note{max-width:600px;color:#999da3}.mobile-cta{display:none}
-@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column;padding:13px 0;gap:10px}.links{width:100%;gap:17px;overflow-x:auto;white-space:nowrap;padding-bottom:5px}.links a{font-size:12px}.brand img{width:66px;height:42px}.hero-inner{padding:58px 0 62px}.section{padding:55px 0}.model-grid,.feature-layout{grid-template-columns:1fr}.model-top{height:125px}.model-body p{min-height:0}.cta-panel{align-items:flex-start;flex-direction:column;padding:27px}.footer-inner{flex-direction:column}.mobile-cta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;padding:10px 4%;box-shadow:0 -4px 20px #00000018}.mobile-cta .btn{width:100%;background:var(--orange);color:#fff}.footer{padding-bottom:82px}}
+:root{
+  --orange:#f36b18;--orange2:#ff8a3d;--ink:#101114;--dark:#17191d;
+  --paper:#f5f5f2;--white:#fff;--muted:#aeb2b8;--line:#2b2e34;
+  --radius:18px;--max:1160px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(var(--max),92%);margin:auto}
+.top{background:#090a0c;color:#d9dadd;text-align:center;padding:9px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.site-header{background:#fff;position:sticky;top:0;z-index:50;border-bottom:1px solid #e8e8e5}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.brand img{width:72px;height:48px;object-fit:contain;background:var(--orange);border-radius:7px;padding:4px}
+.brand-name{font-size:18px;line-height:1.1;font-weight:900;letter-spacing:.045em;white-space:nowrap}
+.brand-name small{display:block;color:#777b81;font-size:9px;letter-spacing:.19em;font-weight:700;margin-top:7px}
+.links{display:flex;align-items:center;gap:24px;font-size:13px;font-weight:700}
+.links a{padding:30px 0 27px;border-bottom:3px solid transparent}
+.links a:hover,.links a.active{color:var(--orange);border-color:var(--orange)}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:
+radial-gradient(ellipse at 88% 20%,#41454c 0,transparent 35%),
+linear-gradient(115deg,#101114 0%,#1b1e23 58%,#292d33 100%);color:#fff}
+.hero:before{content:"";position:absolute;z-index:-1;width:540px;height:540px;border:1px solid #ffffff18;border-radius:50%;right:-180px;top:-170px;box-shadow:0 0 0 45px #ffffff08,0 0 0 95px #ffffff05}
+.hero:after{content:"iCAUR";position:absolute;z-index:-1;right:3%;bottom:-48px;font-size:clamp(100px,20vw,250px);font-weight:900;letter-spacing:-.09em;color:#ffffff08;line-height:1}
+.hero-inner{padding:92px 0 96px;max-width:760px}
+.eyebrow,.kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
+.eyebrow{color:#ffb17e;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:30px;height:2px;background:var(--orange)}
+.hero h1{font-size:clamp(48px,8.5vw,94px);line-height:.93;letter-spacing:-.07em;margin:23px 0 22px;max-width:780px}
+.hero h1 span{color:var(--orange)}
+.hero p{font-size:clamp(16px,2vw,19px);max-width:570px;color:#d0d3d7;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:13px 21px;border-radius:5px;border:1px solid transparent;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;transition:.2s}
+.btn-primary{background:var(--orange);color:#fff}
+.btn-primary:hover{background:var(--orange2);transform:translateY(-2px)}
+.btn-outline{border-color:#777d85;color:#fff}
+.btn-outline:hover{border-color:#fff;background:#fff;color:var(--ink)}
+.hero-note{margin-top:34px;color:#aeb2b8;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.hero-note span{color:var(--orange);padding:0 8px}
+.trust-strip{background:#fff;border-bottom:1px solid #e7e7e3}
+.trust-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:20px 0;gap:20px}
+.trust-item{font-size:12px;font-weight:700;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.trust-item b{color:var(--orange);font-size:17px}
+.section{padding:82px 0}
+.section-head{max-width:710px}
+.kicker{color:var(--orange);display:block}
+h2{font-size:clamp(32px,5vw,51px);line-height:1.02;letter-spacing:-.055em;margin:12px 0 17px}
+.intro{color:#686d74;max-width:680px;margin:0}
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:36px}
+.model-card{background:#fff;border:1px solid #e6e6e2;border-radius:var(--radius);overflow:hidden;transition:transform .22s,border-color .22s,box-shadow .22s}
+.model-card:hover{transform:translateY(-5px);border-color:#f5a16d;box-shadow:0 15px 35px #11111112}
+.model-top{height:180px;background:linear-gradient(140deg,#17191d,#30343b);color:#fff;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.model-top:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff20;border-radius:50%;right:-35px;top:-80px;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff05}
+.model-top:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--orange)}
+.model-top strong{font-size:clamp(28px,4vw,40px);letter-spacing:-.06em;position:relative;z-index:1}
+.model-body{padding:24px}
+.model-body h3{font-size:21px;margin:0 0 7px}
+.model-body p{font-size:13px;color:#70757c;min-height:42px;margin:0 0 19px}
+.text-link{font-size:10px;font-weight:900;color:#d9530b;letter-spacing:.12em;text-transform:uppercase}
+.personal{background:#111317;color:#fff;position:relative;overflow:hidden}
+.personal:after{content:"B.";position:absolute;right:4%;bottom:-100px;font-size:330px;font-weight:900;letter-spacing:-.1em;color:#ffffff06;line-height:1}
+.feature-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center;position:relative;z-index:1}
+.personal .intro{color:#b9bdc3}
+.personal h2{max-width:570px}
+.personal .btn{margin-top:25px}
+.feature-list{display:grid;gap:12px}
+.feature-item{border:1px solid #ffffff24;border-radius:12px;padding:19px 20px;background:#ffffff05}
+.feature-item strong{display:block;color:#fff;font-size:14px}
+.feature-item span{font-size:12px;color:#aeb3ba}
+.feature-number{color:var(--orange);font-size:10px;font-weight:900;letter-spacing:.15em;margin-bottom:5px;display:block}
+.cta-section{padding:68px 0}
+.cta-panel{background:var(--orange);color:#fff;border-radius:var(--radius);padding:38px 40px;display:flex;align-items:center;justify-content:space-between;gap:25px;position:relative;overflow:hidden}
+.cta-panel:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #ffffff45;border-radius:50%;right:22%;top:-150px;box-shadow:0 0 0 30px #ffffff12}
+.cta-panel>div,.cta-panel>a{position:relative;z-index:1}
+.cta-panel h2{margin:0;font-size:clamp(27px,4vw,42px);max-width:620px}
+.cta-panel p{margin:8px 0 0;color:#fff4eb;font-size:14px}
+.cta-panel .btn{background:#fff;color:var(--ink);white-space:nowrap}
+.cta-panel .btn:hover{background:var(--ink);color:#fff}
+.footer{background:#090a0c;color:#c8c9cc;padding:35px 0 28px;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap}
+.footer strong{color:#fff;font-size:14px}
+.footer-note{max-width:570px;color:#999da3}
+.mobile-cta{display:none}
+@media(max-width:760px){
+ .nav{align-items:flex-start;flex-direction:column;padding:13px 0 8px;gap:7px}
+ .links{width:100%;gap:20px;overflow-x:auto;white-space:nowrap;padding:0 0 5px;scrollbar-width:none}
+ .links::-webkit-scrollbar{display:none}
+ .links a{font-size:12px;padding:10px 0 9px}
+ .brand img{width:62px;height:42px}
+ .brand-name{font-size:16px}
+ .hero-inner{padding:65px 0 68px}
+ .hero:before{width:360px;height:360px;right:-190px;top:-80px}
+ .section{padding:58px 0}
+ .model-grid,.feature-layout{grid-template-columns:1fr}
+ .model-grid{gap:13px;margin-top:27px}
+ .model-top{height:135px}
+ .model-body p{min-height:0}
+ .feature-layout{gap:30px}
+ .cta-panel{align-items:flex-start;flex-direction:column;padding:28px 25px}
+ .trust-inner{grid-template-columns:1fr;gap:10px;padding:16px 0}
+ .footer-inner{flex-direction:column}
+ .mobile-cta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;padding:9px 4%;box-shadow:0 -4px 20px #00000018}
+ .mobile-cta .btn{width:100%;background:var(--orange);color:#fff}
+ .footer{padding-bottom:88px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="top">Independent iCAUR Sales Consultant · Malaysia</div>
-<header class="site-header"><div class="wrap nav">
-<a class="brand" href="index.html"><img src="icaur-logo.jpg" alt="Official iCAUR logo"><span class="brand-name">iCAUR BY MR.B<small>PERSONAL AUTOMOTIVE CONSULTANCY</small></span></a>
-<nav class="links" aria-label="Main navigation"><a class="active" href="index.html">Home</a><a href="vehicles.html">Vehicles</a><a href="why-icaur.html">Why iCAUR</a><a href="about.html">About Mr.B</a><a href="contact.html">Contact</a></nav>
-</div></header>
+<header class="site-header">
+ <div class="wrap nav">
+  <a class="brand" href="index.html">
+   <img src="icaur-logo.jpg" alt="iCAUR logo">
+   <span class="brand-name">iCAUR BY MR.B<small>PERSONAL AUTOMOTIVE CONSULTANCY</small></span>
+  </a>
+  <nav class="links" aria-label="Main navigation">
+   <a class="active" href="index.html">Home</a>
+   <a href="vehicles.html">Vehicles</a>
+   <a href="why-icaur.html">Why iCAUR</a>
+   <a href="about.html">About Mr.B</a>
+   <a href="contact.html">Contact</a>
+  </nav>
+ </div>
+</header>
 <main>
-<section class="hero"><div class="wrap"><div class="hero-inner"><div class="eyebrow">Your iCAUR journey starts here</div><h1>BORN TO <span>PLAY.</span><br>BUILT TO EXPLORE.</h1><p>Discover the iCAUR range with Mr.B. Get clear answers, explore the features and arrange a personal vehicle viewing or test drive.</p><div class="actions"><a class="btn btn-primary" href="vehicles.html">Explore the range</a><a class="btn btn-outline" data-whatsapp href="#">Chat with Mr.B</a></div><div class="hero-note">Personal service · Straightforward advice · Direct contact</div></div></div></section>
-<section class="section"><div class="wrap"><div class="section-head"><div class="kicker">Discover the range</div><h2>Find the iCAUR for your next adventure.</h2><p class="intro">Explore the iCAUR 03, iCAUR V23 and iCAUR V27. Ask Mr.B about specifications, availability, promotions and arranging a viewing.</p></div><div class="model-grid">
-<a class="model-card" href="vehicles.html"><div class="model-top"><strong>iCAUR 03</strong></div><div class="model-body"><h3>iCAUR 03</h3><p>Explore the model, features and ownership details.</p><span class="text-link">Discover the 03 →</span></div></a>
-<a class="model-card" href="vehicles.html"><div class="model-top"><strong>V23</strong></div><div class="model-body"><h3>iCAUR V23</h3><p>Get to know the distinctive electric adventure SUV.</p><span class="text-link">Discover the V23 →</span></div></a>
-<a class="model-card" href="vehicles.html"><div class="model-top"><strong>V27</strong></div><div class="model-body"><h3>iCAUR V27</h3><p>Explore the model and request the latest information.</p><span class="text-link">Discover the V27 →</span></div></a>
-</div></div></section>
-<section class="section feature-band"><div class="wrap feature-layout"><div><div class="kicker">A personal approach</div><h2>Good decisions start with clear answers.</h2><p class="intro">Choosing a vehicle is a big decision. Mr.B is here to help you understand the range, compare features and take the next step at your own pace.</p><a class="btn btn-outline" href="about.html">Meet Mr.B</a></div><div class="feature-list"><div class="feature-item"><strong>Explore with confidence</strong><span>Understand the models and their key features.</span></div><div class="feature-item"><strong>Arrange a viewing</strong><span>Speak directly with Mr.B to plan your visit.</span></div><div class="feature-item"><strong>Get personal assistance</strong><span>One-to-one support from enquiry to delivery.</span></div></div></div></section>
-<section class="section"><div class="wrap"><div class="cta-panel"><div><h2>Ready to meet your iCAUR?</h2><p>Let's talk about the model that suits your journey.</p></div><a class="btn" data-whatsapp href="#">Enquire on WhatsApp</a></div></div></section>
+ <section class="hero">
+  <div class="wrap"><div class="hero-inner">
+   <div class="eyebrow">Your iCAUR journey starts here</div>
+   <h1>BORN TO <span>PLAY.</span><br>BUILT TO EXPLORE.</h1>
+   <p>Discover the iCAUR range with Mr.B. Get clear answers, explore the features and arrange a personal vehicle viewing or test drive.</p>
+   <div class="actions">
+    <a class="btn btn-primary" href="vehicles.html">Explore the range</a>
+    <a class="btn btn-outline" data-whatsapp href="#">Chat with Mr.B</a>
+   </div>
+   <div class="hero-note">Personal service <span>•</span> Straightforward advice <span>•</span> Direct contact</div>
+  </div></div>
+ </section>
+ <section class="trust-strip">
+  <div class="wrap trust-inner">
+   <div class="trust-item"><b>01</b> Personal consultation</div>
+   <div class="trust-item"><b>02</b> Explore the iCAUR range</div>
+   <div class="trust-item"><b>03</b> Arrange a viewing or test drive</div>
+  </div>
+ </section>
+ <section class="section" id="range">
+  <div class="wrap">
+   <div class="section-head">
+    <span class="kicker">Discover the range</span>
+    <h2>Find the iCAUR for your next adventure.</h2>
+    <p class="intro">Explore the iCAUR 03, iCAUR V23 and iCAUR V27. Ask Mr.B about specifications, availability, promotions and arranging a viewing.</p>
+   </div>
+   <div class="model-grid">
+    <a class="model-card" href="vehicles.html"><div class="model-top"><strong>iCAUR 03</strong></div><div class="model-body"><h3>iCAUR 03</h3><p>Explore the model, features and ownership details.</p><span class="text-link">Discover the 03 →</span></div></a>
+    <a class="model-card" href="vehicles.html"><div class="model-top"><strong>iCAUR V23</strong></div><div class="model-body"><h3>iCAUR V23</h3><p>Get to know the distinctive electric adventure SUV.</p><span class="text-link">Discover the V23 →</span></div></a>
+    <a class="model-card" href="vehicles.html"><div class="model-top"><strong>iCAUR V27</strong></div><div class="model-body"><h3>iCAUR V27</h3><p>Explore the model and request the latest information.</p><span class="text-link">Discover the V27 →</span></div></a>
+   </div>
+  </div>
+ </section>
+ <section class="section personal">
+  <div class="wrap feature-layout">
+   <div>
+    <span class="kicker">A personal approach</span>
+    <h2>Good decisions start with clear answers.</h2>
+    <p class="intro">Choosing a vehicle is a big decision. Mr.B is here to help you understand the range, compare features and take the next step at your own pace.</p>
+    <a class="btn btn-outline" href="about.html">Meet Mr.B</a>
+   </div>
+   <div class="feature-list">
+    <div class="feature-item"><span class="feature-number">01 / EXPLORE</span><strong>Explore with confidence</strong><span>Understand the models and their key features.</span></div>
+    <div class="feature-item"><span class="feature-number">02 / EXPERIENCE</span><strong>Arrange a viewing</strong><span>Speak directly with Mr.B to plan your visit.</span></div>
+    <div class="feature-item"><span class="feature-number">03 / OWNERSHIP</span><strong>Get personal assistance</strong><span>One-to-one support from enquiry to delivery.</span></div>
+   </div>
+  </div>
+ </section>
+ <section class="cta-section">
+  <div class="wrap">
+   <div class="cta-panel">
+    <div><h2>Ready to meet your iCAUR?</h2><p>Let's talk about the model that suits your journey.</p></div>
+    <a class="btn" data-whatsapp href="#">Enquire on WhatsApp</a>
+   </div>
+  </div>
+ </section>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><div><strong>iCAUR by Mr.B</strong><br>Born to Play.</div><div class="footer-note">Independent sales consultancy. This is a personal sales consultant website and is not the manufacturer's or official corporate website.</div><div>© <span id="year"></span> iCAUR by Mr.B</div></div></footer>
+<footer class="footer">
+ <div class="wrap footer-inner">
+  <div><strong>iCAUR by Mr.B</strong><br>Born to Play.</div>
+  <div class="footer-note">Independent sales consultancy. This is a personal sales consultant website and is not the manufacturer's or official corporate website.</div>
+  <div>© <span id="year"></span> iCAUR by Mr.B</div>
+ </div>
+</footer>
 <div class="mobile-cta"><a class="btn" data-whatsapp href="#">Chat with Mr.B on WhatsApp</a></div>
 <script>
 const WHATSAPP_NUMBER="60122523300";
 function whatsappLink(message){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message)}
-document.querySelectorAll("[data-whatsapp]").forEach(el=>{el.href=whatsappLink("Hi Mr.B, I visited iCAUR by Mr.B and would like to enquire about iCAUR vehicles.");el.target="_blank";el.rel="noopener"});
+document.querySelectorAll("[data-whatsapp]").forEach(el=>{
+ el.href=whatsappLink("Hi Mr.B, I visited iCAUR by Mr.B and would like to enquire about iCAUR vehicles.");
+ el.target="_blank";el.rel="noopener";
+});
 document.getElementById("year").textContent=new Date().getFullYear();
 </script>
 </body>
