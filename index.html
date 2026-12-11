@@ -33,7 +33,7 @@ radial-gradient(ellipse at 88% 20%,#41454c 0,transparent 35%),
 linear-gradient(115deg,#101114 0%,#1b1e23 58%,#292d33 100%);color:#fff}
 .hero:before{content:"";position:absolute;z-index:-1;width:540px;height:540px;border:1px solid #ffffff18;border-radius:50%;right:-180px;top:-170px;box-shadow:0 0 0 45px #ffffff08,0 0 0 95px #ffffff05}
 .hero:after{content:"iCAUR";position:absolute;z-index:-1;right:3%;bottom:-48px;font-size:clamp(100px,20vw,250px);font-weight:900;letter-spacing:-.09em;color:#ffffff08;line-height:1}
-.hero-inner{padding:92px 0 96px;max-width:760px}
+.hero-layout{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:30px;min-height:620px;padding:48px 0 54px}\n.hero-inner{padding:38px 0;max-width:650px}
 .eyebrow,.kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
 .eyebrow{color:#ffb17e;display:flex;align-items:center;gap:12px}
 .eyebrow:before{content:"";width:30px;height:2px;background:var(--orange)}
@@ -46,7 +46,7 @@ linear-gradient(115deg,#101114 0%,#1b1e23 58%,#292d33 100%);color:#fff}
 .btn-primary:hover{background:var(--orange2);transform:translateY(-2px)}
 .btn-outline{border-color:#777d85;color:#fff}
 .btn-outline:hover{border-color:#fff;background:#fff;color:var(--ink)}
-.hero-note{margin-top:34px;color:#aeb2b8;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.hero-vehicles{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}\n.hero-car{min-width:0;border:1px solid #ffffff22;border-radius:14px;overflow:hidden;background:#191c21;box-shadow:0 18px 45px #0006}\n.hero-car img{width:100%;height:clamp(170px,22vw,270px);object-fit:cover}\n.hero-car.v23{background:#f2f2f0}\n.hero-car.v23 img{object-fit:contain}\n.hero-car span{display:block;padding:10px 12px;color:#fff;font-size:10px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;background:#101114}\n.hero-note{grid-column:1/-1;margin-top:0;color:#aeb2b8;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
 .hero-note span{color:var(--orange);padding:0 8px}
 .trust-strip{background:#fff;border-bottom:1px solid #e7e7e3}
 .trust-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:20px 0;gap:20px}
@@ -136,7 +136,7 @@ h2{font-size:clamp(32px,5vw,51px);line-height:1.02;letter-spacing:-.055em;margin
 </header>
 <main>
  <section class="hero">
-  <div class="wrap"><div class="hero-inner">
+  <div class="wrap"><div class="hero-layout"><div class="hero-inner">
    <div class="eyebrow">Your iCAUR journey starts here</div>
    <h1>BORN TO <span>PLAY.</span><br>BUILT TO EXPLORE.</h1>
    <p>Discover the iCAUR range with Mr.B. Get clear answers, explore the features and arrange a personal vehicle viewing or test drive.</p>
@@ -144,8 +144,13 @@ h2{font-size:clamp(32px,5vw,51px);line-height:1.02;letter-spacing:-.055em;margin
     <a class="btn btn-primary" href="vehicles.html">Explore the range</a>
     <a class="btn btn-outline" data-whatsapp href="#">Chat with Mr.B</a>
    </div>
-   <div class="hero-note">Personal service <span>•</span> Straightforward advice <span>•</span> Direct contact</div>
-  </div></div>
+  </div>
+  <div class="hero-vehicles" aria-label="Featured iCAUR models">
+   <div class="hero-car"><img src="icaur-03-hero.jpg" alt="White iCAUR 03 electric SUV"><span>iCAUR 03</span></div>
+   <div class="hero-car v23"><img src="icaur-v23-hero.jpg" alt="Orange iCAUR V23 electric SUV"><span>iCAUR V23</span></div>
+  </div>
+  <div class="hero-note">Personal service <span>•</span> Straightforward advice <span>•</span> Direct contact</div>
+  </div>
  </section>
  <section class="trust-strip">
   <div class="wrap trust-inner">
