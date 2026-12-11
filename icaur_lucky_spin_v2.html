@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111216">
+<title>iCAUR Lucky Spin | Petaling Jaya</title>
+<style>
+:root{--bg:#101115;--panel:#1b1d23;--gold:#d8b46a;--gold2:#f3d99e;--text:#f7f3e9;--muted:#b9b6ae;--line:#ffffff20;--red:#db7770}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#343238 0,#17181d 44%,#0d0e11 100%);color:var(--text);font-family:Arial,Helvetica,sans-serif;min-height:100vh;padding:20px}
+.wrap{max-width:1050px;margin:auto}.brand{text-align:center;color:var(--gold);letter-spacing:.2em;font-size:12px;font-weight:bold}.eyebrow{text-align:center;color:#c7c0b1;font-size:11px;letter-spacing:.22em;margin-top:14px}h1{text-align:center;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(32px,6vw,56px);margin:8px 0}.intro{text-align:center;color:var(--muted);margin:0 auto 24px;max-width:600px;line-height:1.5}
+.main{display:grid;grid-template-columns:minmax(280px,1fr) minmax(290px,.85fr);gap:28px;align-items:center}.wheelbox{width:min(84vw,470px);aspect-ratio:1;position:relative;margin:auto;filter:drop-shadow(0 20px 30px #0009)}canvas{width:100%;height:100%;display:block}.pointer{position:absolute;z-index:2;top:-5px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:18px solid transparent;border-right:18px solid transparent;border-top:40px solid var(--gold2);filter:drop-shadow(0 3px 4px #000)}
+.hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:21%;aspect-ratio:1;border-radius:50%;background:#17181d;border:5px solid var(--gold);box-shadow:0 0 0 5px #17181d;display:grid;place-items:center;color:var(--gold2);font-weight:900;font-size:clamp(10px,2vw,15px);letter-spacing:.12em}
+.panel,.admin{background:#ffffff0b;border:1px solid var(--line);border-radius:20px;padding:25px}.panel h2{margin:0 0 8px;font-size:23px}.panel p{color:var(--muted);line-height:1.5;font-size:14px;margin:0 0 18px}
+label{display:block;color:#ddd7ca;font-size:12px;font-weight:bold;margin:13px 0 6px}input{width:100%;padding:13px 14px;border-radius:10px;border:1px solid #ffffff2a;background:#101116;color:white;font-size:15px;outline:none}input:focus{border-color:var(--gold)}
+button{border:0;border-radius:999px;padding:15px 20px;background:linear-gradient(135deg,#f3d99e,#bd9145);color:#17130b;font-weight:900;letter-spacing:.08em;cursor:pointer;width:100%;margin-top:17px}button:disabled{opacity:.5;cursor:not-allowed}.secondary{background:#ffffff12;color:var(--text);border:1px solid var(--line)}.result{display:none;margin-top:18px;padding:18px;border:1px solid #d8b46a88;border-radius:14px;background:#d8b46a12;text-align:center}.result.show{display:block}.result .won{font-size:11px;color:var(--gold2);letter-spacing:.16em}.result .gift{font-size:clamp(20px,4vw,27px);font-weight:900;margin:9px 0;color:#fff}.result .detail{font-size:13px;color:#d7d0c2;line-height:1.5}.prizecode{font:800 27px monospace;letter-spacing:.13em;margin:12px 0;color:var(--gold2)}.note{font-size:11px;color:#aaa;line-height:1.5;margin-top:15px}.foot{text-align:center;color:#888;font-size:11px;margin:22px auto}
+.admin{margin-top:25px}.admin summary{cursor:pointer;color:var(--gold2);font-weight:bold}.admin-intro{font-size:12px;color:var(--muted);line-height:1.5}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stats{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.stat{background:#ffffff0c;border:1px solid var(--line);padding:10px 13px;border-radius:10px;font-size:12px;color:var(--muted)}.stat strong{color:white;font-size:18px;display:block;margin-top:4px}.stocktable{width:100%;border-collapse:collapse;font-size:12px;margin-top:12px}.stocktable th,.stocktable td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line)}.stocktable input{max-width:85px;padding:8px}.admin-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}.warning{color:#f1b5a9;font-size:11px;line-height:1.5}.hidden{display:none!important}
+@media(max-width:720px){body{padding:16px}.main{grid-template-columns:1fr;gap:18px}.wheelbox{width:min(78vw,370px)}.panel{text-align:center;padding:21px}.admin-grid{grid-template-columns:1fr}.stocktable{font-size:11px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">iCAUR PETALING JAYA · KLGM</div>
+  <div class="eyebrow">EXCLUSIVE CUSTOMER REWARDS</div>
+  <h1>Lucky Spin</h1>
+  <p class="intro">Take a spin and stand a chance to win exclusive gifts for your iCAUR. Good luck!</p>
+
+  <div class="main">
+    <div class="wheelbox">
+      <div class="pointer"></div>
+      <canvas id="wheel" width="900" height="900" aria-label="Prize wheel"></canvas>
+      <div class="hub">LUCKY<br>SPIN</div>
+    </div>
+    <section class="panel">
+      <h2>Your lucky moment starts here.</h2>
+      <p>Enter your details, then tap spin. If you win, keep your prize code and show it to our iCAUR team.</p>
+      <form id="entry">
+        <label for="customer">Customer name</label>
+        <input id="customer" name="customer" autocomplete="name" required maxlength="70" placeholder="Enter your name">
+        <label for="mobile">Mobile number</label>
+        <input id="mobile" name="mobile" autocomplete="tel" inputmode="tel" required maxlength="20" placeholder="e.g. 0123456789">
+        <button id="spin" type="submit">SPIN THE WHEEL</button>
+      </form>
+      <div class="result" id="result" aria-live="polite">
+        <div class="won" id="wonLabel">CONGRATULATIONS!</div>
+        <div class="gift" id="gift"></div>
+        <div class="detail" id="giftDetail"></div>
+        <div class="won" style="margin-top:14px">YOUR PRIZE CODE</div>
+        <div class="prizecode" id="prizecode"></div>
+        <div class="detail">Please show this screen to the iCAUR Petaling Jaya team to verify your prize.</div>
+      </div>
+      <div class="note">One spin per mobile number on this device. Prize redemption is subject to showroom verification and campaign terms.</div>
+    </section>
+  </div>
+
+  <details class="admin">
+    <summary>Campaign admin · stock & winners</summary>
+    <p class="admin-intro">Local campaign controls for this browser. Change remaining stock and weights below. The wheel automatically excludes sold-out prizes and recalculates the draw.</p>
+    <div class="stats">
+      <div class="stat">Winning gifts remaining<strong id="remaining">11</strong></div>
+      <div class="stat">Spins recorded on this device<strong id="spinCount">0</strong></div>
+      <div class="stat">Prizes redeemed<strong id="redeemedCount">0</strong></div>
+    </div>
+    <div style="overflow-x:auto">
+      <table class="stocktable">
+        <thead><tr><th>Prize</th><th>Remaining</th><th>Weight</th><th>Won</th><th>Redeemed</th></tr></thead>
+        <tbody id="stockRows"></tbody>
+      </table>
+    </div>
+    <div class="admin-actions">
+      <button class="secondary" id="export">EXPORT WINNERS CSV</button>
+      <button class="secondary" id="reset">RESET CAMPAIGN DATA</button>
+    </div>
+    <p class="warning">Important: this single-file version stores records in this browser only. It does not synchronise stock or block repeat spins across different phones/tablets. For a live multi-device showroom campaign, connect it to a shared database before launch.</p>
+  </details>
+  <div class="foot">iCAUR Petaling Jaya · KLGM | Gifts are subject to availability and campaign terms.</div>
+</div>
+<script>
+/*
+  CAMPAIGN SETUP
+  10 standard gifts + 1 Mystery Gift.
+  Mystery Gift bundle: hotel dinner buffet for 2 adults + 3D2N holiday stay.
+  Adjust initialStock and weight values below to suit the campaign.
+*/
+const defaultPrizes = [
+  {id:"ceramic",name:"Ceramic Coating",detail:"Enjoy a ceramic coating gift for your vehicle.",initialStock:1,weight:5,code:"ICAUR-CERA"},
+  {id:"cover",name:"Car Cover",detail:"An exclusive car cover for your iCAUR.",initialStock:1,weight:10,code:"ICAUR-COVER"},
+  {id:"visor",name:"Window Visor",detail:"A window visor gift for your iCAUR.",initialStock:2,weight:15,code:"ICAUR-VISOR"},
+  {id:"headlamp",name:"Headlamp PPF",detail:"Complimentary headlamp paint protection film.",initialStock:2,weight:20,code:"ICAUR-PPF"},
+  {id:"carpet",name:"Carpet (Front + Rear)",detail:"A front and rear carpet set for your iCAUR.",initialStock:2,weight:20,code:"ICAUR-MAT"},
+  {id:"holder",name:"Phone Holder",detail:"An exclusive phone holder for your vehicle.",initialStock:2,weight:30,code:"ICAUR-HOLDER"},
+  {id:"mystery",name:"Mystery Gift",detail:"A hotel dinner buffet for 2 adults PLUS a 3 days / 2 nights holiday stay. Hotel, dates, blackout periods and booking terms to be confirmed by the campaign organiser.",initialStock:1,weight:3,code:"ICAUR-MYSTERY"}
+];
+const STORAGE_KEY="icaurLuckySpinCampaign_v2";
+let state=loadState(),rotation=0,busy=false;
+function loadState(){
+  try{
+    const saved=JSON.parse(localStorage.getItem(STORAGE_KEY));
+    if(saved && Array.isArray(saved.prizes) && Array.isArray(saved.winners)){
+      const byId=new Map(saved.prizes.map(p=>[p.id,p]));
+      return {prizes:defaultPrizes.map(d=>({...d,...(byId.get(d.id)||{}),initialStock:d.initialStock})),winners:saved.winners};
+    }
+  }catch(e){}
+  return {prizes:defaultPrizes.map(p=>({...p,remaining:p.initialStock,won:0,redeemed:0})),winners:[]};
+}
+state.prizes.forEach(p=>{if(p.remaining===undefined)p.remaining=p.initialStock;if(p.won===undefined)p.won=0;if(p.redeemed===undefined)p.redeemed=0});
+function save(){localStorage.setItem(STORAGE_KEY,JSON.stringify(state));}
+const canvas=document.getElementById("wheel"),ctx=canvas.getContext("2d");
+const colors=["#252932","#bd9145","#41454d","#d8b46a","#30343b","#a77e3e","#555a63","#e2c17c","#393d45"];
+const noPrize={id:"none",name:"No Prize",detail:"Thank you for playing! We hope to see you again.",code:""};
+function wheelItems(){return [...state.prizes.filter(p=>p.remaining>0),noPrize];}
+function draw(){
+  const items=wheelItems(),n=items.length,arc=Math.PI*2/n,c=450,r=420;
+  ctx.clearRect(0,0,900,900);ctx.save();ctx.translate(c,c);ctx.rotate(rotation);
+  items.forEach((p,i)=>{
+    const start=-Math.PI/2+i*arc;
+    ctx.beginPath();ctx.moveTo(0,0);ctx.arc(0,0,r,start,start+arc);ctx.closePath();
+    ctx.fillStyle=p.id==="none"?"#77716c":colors[i%colors.length];ctx.fill();
+    ctx.strokeStyle="#f3dfb9";ctx.lineWidth=4;ctx.stroke();
+    ctx.save();ctx.rotate(start+arc/2);ctx.textAlign="right";ctx.fillStyle="#fff";ctx.font="bold 25px Arial";ctx.shadowColor="#0009";ctx.shadowBlur=4;
+    let label=p.name.length>24?p.name.slice(0,22)+"…":p.name;ctx.fillText(label,r-32,9);ctx.restore();
+  });
+  ctx.restore();
+}
+function weightedPick(){
+  const available=state.prizes.filter(p=>p.remaining>0);
+  // No Prize receives a fixed weight. Winning-prize weights are scaled by stock availability.
+  const entries=[...available.map(p=>({item:p,weight:p.weight*Math.sqrt(p.remaining)})),{item:noPrize,weight:55}];
+  const total=entries.reduce((s,e)=>s+e.weight,0);let r=Math.random()*total;
+  for(const e of entries){r-=e.weight;if(r<=0)return e.item;}
+  return noPrize;
+}
+function updateAdmin(){
+  const rows=document.getElementById("stockRows");rows.innerHTML="";
+  state.prizes.forEach(p=>{
+    const tr=document.createElement("tr");
+    tr.innerHTML=`<td>${escapeHtml(p.name)}</td><td><input aria-label="${escapeHtml(p.name)} remaining stock" type="number" min="0" max="999" value="${p.remaining}" data-stock="${p.id}"></td><td><input aria-label="${escapeHtml(p.name)} weight" type="number" min="0" max="1000" value="${p.weight}" data-weight="${p.id}"></td><td>${p.won}</td><td><button type="button" class="secondary redeem" data-redeem="${p.id}" style="margin:0;padding:7px 10px;width:auto">+1</button> ${p.redeemed}</td>`;
+    rows.appendChild(tr);
+  });
+  document.getElementById("remaining").textContent=state.prizes.reduce((s,p)=>s+p.remaining,0);
+  document.getElementById("spinCount").textContent=state.winners.length;
+  document.getElementById("redeemedCount").textContent=state.prizes.reduce((s,p)=>s+p.redeemed,0);
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function normalizeMobile(s){return s.replace(/\D/g,"");}
+draw();updateAdmin();
+document.getElementById("stockRows").addEventListener("change",e=>{
+  const el=e.target;
+  if(el.dataset.stock){const p=state.prizes.find(x=>x.id===el.dataset.stock);p.remaining=Math.max(0,Math.min(999,Number(el.value)||0));}
+  if(el.dataset.weight){const p=state.prizes.find(x=>x.id===el.dataset.weight);p.weight=Math.max(0,Math.min(1000,Number(el.value)||0));}
+  save();updateAdmin();draw();
+});
+document.getElementById("stockRows").addEventListener("click",e=>{
+  const id=e.target.dataset.redeem;if(!id)return;
+  const p=state.prizes.find(x=>x.id===id);if(p && p.won>p.redeemed){p.redeemed++;save();updateAdmin();}
+});
+document.getElementById("entry").addEventListener("submit",e=>{
+  e.preventDefault();if(busy)return;
+  const name=document.getElementById("customer").value.trim(),mobile=normalizeMobile(document.getElementById("mobile").value);
+  if(!name||mobile.length<8){alert("Please enter your name and a valid mobile number.");return;}
+  if(state.winners.some(w=>w.mobile===mobile)){alert("A spin has already been recorded for this mobile number on this device.");return;}
+  const winner=weightedPick(),items=wheelItems(),index=items.findIndex(x=>x.id===winner.id);
+  if(index<0)return;
+  busy=true;const spinBtn=document.getElementById("spin");spinBtn.disabled=true;
+  document.getElementById("result").classList.remove("show");
+  const arc=Math.PI*2/items.length;
+  const desired=-Math.PI/2-(index+.5)*arc;
+  const current=((rotation%(Math.PI*2))+Math.PI*2)%(Math.PI*2);
+  let delta=(desired-current)%(Math.PI*2);if(delta<0)delta+=Math.PI*2;
+  const start=rotation,end=rotation+Math.PI*2*6+delta,duration=5200,started=performance.now();
+  function ease(t){return 1-Math.pow(1-t,4);}
+  function frame(now){
+    const t=Math.min(1,(now-started)/duration);rotation=start+(end-start)*ease(t);draw();
+    if(t<1){requestAnimationFrame(frame);return;}
+    rotation=end;draw();busy=false;spinBtn.disabled=false;spinBtn.textContent="SPIN COMPLETED";
+    const won=winner.id!=="none";
+    let code="";
+    if(won){
+      winner.remaining--;winner.won++;
+      code="MB"+Math.floor(100000+Math.random()*900000);
+    }
+    const record={name,mobile,prize:winner.name,prizeId:winner.id,code,redeemed:false,at:new Date().toISOString()};
+    state.winners.push(record);save();updateAdmin();
+    document.getElementById("wonLabel").textContent=won?"CONGRATULATIONS! YOU WON":"THANK YOU FOR PLAYING";
+    document.getElementById("gift").textContent=winner.name;
+    document.getElementById("giftDetail").textContent=winner.detail;
+    document.getElementById("prizecode").textContent=won?code:"—";
+    document.getElementById("prizecode").style.display=won?"block":"none";
+    document.getElementById("result").classList.add("show");
+    document.getElementById("entry").querySelectorAll("input").forEach(i=>i.disabled=true);
+    draw();
+  }
+  requestAnimationFrame(frame);
+});
+document.getElementById("export").addEventListener("click",()=>{
+  const rows=[["Name","Mobile","Prize","Prize Code","Redeemed","Date"],...state.winners.map(w=>[w.name,w.mobile,w.prize,w.code,w.redeemed?"Yes":"No",w.at])];
+  const csv=rows.map(row=>row.map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(",")).join("\r\n");
+  const blob=new Blob([csv],{type:"text/csv;charset=utf-8;"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+  a.href=url;a.download="icaur-lucky-spin-winners.csv";a.click();URL.revokeObjectURL(url);
+});
+document.getElementById("reset").addEventListener("click",()=>{
+  if(!confirm("Reset all spins, winners, stock and redemption counts on this browser?"))return;
+  state={prizes:defaultPrizes.map(p=>({...p,remaining:p.initialStock,won:0,redeemed:0})),winners:[]};
+  save();rotation=0;draw();updateAdmin();
+  document.getElementById("entry").reset();document.getElementById("entry").querySelectorAll("input").forEach(i=>i.disabled=false);
+  const b=document.getElementById("spin");b.disabled=false;b.textContent="SPIN THE WHEEL";
+  document.getElementById("result").classList.remove("show");
+});
+</script>
+</body>
+</html>
