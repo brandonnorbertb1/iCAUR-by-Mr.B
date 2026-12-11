@@ -1,116 +1,135 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Contact Mr.B for iCAUR vehicle enquiries, test drives and appointments in Malaysia.">
-  <title>Contact Mr.B | iCAUR BY MR.B</title>
-  <style>
-    :root{--ink:#111317;--dark:#171a1f;--paper:#f5f5f1;--white:#fff;--muted:#70747b;--line:#dedfdb;--orange:#f36b18}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
-    .top{background:#111;color:#fff;text-align:center;padding:10px 14px;font-size:11px;letter-spacing:.18em}
-    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{min-height:100px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px 0}
-    .brand{display:flex;align-items:center;gap:14px;min-width:0}.brand img{width:76px;height:76px;object-fit:contain;border-radius:10px}.brand-name{font-size:21px;font-weight:800;letter-spacing:.04em;line-height:1.2}.brand-name small{display:block;margin-top:7px;font-size:10px;letter-spacing:.2em;color:#777;font-weight:600}
-    .links{display:flex;align-items:center;gap:22px;flex-wrap:wrap;font-size:14px}.links a{padding:8px 0;border-bottom:3px solid transparent}.links a:hover,.links a.active{border-color:var(--orange);color:var(--orange)}
-    .hero{background:linear-gradient(115deg,#111317 0%,#20242a 70%,#30251e 100%);color:#fff;padding:82px 0 76px}.eyebrow,.kicker{text-transform:uppercase;letter-spacing:.2em;font-size:12px;color:#aeb2b8}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.055em;max-width:800px;margin:20px 0}.hero p{font-size:19px;color:#d5d7da;max-width:650px;margin:0}.hero .accent{color:var(--orange)}
-    .section{padding:68px 0}.intro{max-width:700px;color:var(--muted);font-size:18px}.section h2{font-size:clamp(30px,4vw,46px);line-height:1.1;letter-spacing:-.045em;margin:10px 0 18px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.tile{background:#fff;border:1px solid var(--line);padding:25px;border-radius:4px;min-height:190px}.tile .number{color:var(--orange);font-size:12px;letter-spacing:.15em;font-weight:700}.tile h3{font-size:21px;margin:12px 0 8px}.tile p{font-size:14px;color:var(--muted);margin:0}
-    .contact-band{background:#e9eae6}.split{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}.panel{background:#fff;border:1px solid var(--line);padding:30px;border-radius:4px}.panel h3{font-size:25px;margin:0 0 8px}.panel p{color:var(--muted);font-size:14px;margin-top:0}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#fff;border:0;padding:16px 22px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;min-height:54px}.btn:hover{background:#d9570c}.btn.secondary{background:#111317}.btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.detail{margin:22px 0 0;color:#555;font-size:14px}.detail strong{color:#111}
-    label{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin:15px 0 6px}input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d0d2d0;background:#fff;font:inherit;font-size:15px;border-radius:2px;color:#111}textarea{min-height:100px;resize:vertical}input:focus,select:focus,textarea:focus{outline:2px solid #f7b184;border-color:var(--orange)}.form-note{font-size:12px!important;color:#777!important;margin:14px 0 0!important}
-    .footer{background:#111317;color:#c9cbd0;padding:30px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.footer strong{color:#fff}
-    .sticky-cta{display:none}
-    @media(max-width:760px){.wrap{width:calc(100% - 36px)}.nav{align-items:flex-start;flex-direction:column;gap:12px;padding:14px 0}.brand img{width:60px;height:60px}.brand-name{font-size:18px}.brand-name small{font-size:9px}.links{gap:16px 20px;font-size:13px}.hero{padding:64px 0 58px}.hero p{font-size:17px}.section{padding:48px 0}.grid,.split{grid-template-columns:1fr}.grid{gap:12px}.tile{min-height:0}.panel{padding:22px}.sticky-cta{display:block;position:sticky;bottom:0;background:#fff;padding:12px 18px;border-top:1px solid var(--line);z-index:4}.sticky-cta .btn{width:100%}body{padding-bottom:0}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Contact Brandon Norbert, known as Mr.B, for iCAUR vehicle enquiries, viewings and appointments in Malaysia.">
+<meta name="theme-color" content="#101114">
+<title>Contact Mr.B | iCAUR by Mr.B</title>
+<style>
+:root{--orange:#f36b18;--ink:#101114;--dark:#111317;--paper:#f5f5f2;--muted:#686d74;--line:#e8e8e5;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),92%);margin:auto}
+.top{background:#090a0c;color:#d9dadd;text-align:center;padding:9px 12px;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.site-header{background:#fff;position:sticky;top:0;z-index:50;border-bottom:1px solid var(--line)}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:13px;min-width:0}
+.brand img{width:72px;height:48px;object-fit:contain;background:var(--orange);border-radius:7px;padding:4px}
+.brand-name{font-size:18px;line-height:1.1;font-weight:900;letter-spacing:.045em;white-space:nowrap}
+.brand-name small{display:block;color:#777b81;font-size:9px;letter-spacing:.19em;font-weight:700;margin-top:7px}
+.links{display:flex;align-items:center;gap:24px;font-size:13px;font-weight:700}
+.links a{padding:30px 0 27px;border-bottom:3px solid transparent}
+.links a:hover,.links a.active{color:var(--orange);border-color:var(--orange)}
+.hero{background:linear-gradient(120deg,#111317,#202329);color:#fff}
+.hero-inner{padding:76px 0 82px;min-height:440px;display:flex;flex-direction:column;justify-content:center}
+.eyebrow,.kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
+.eyebrow{color:#ffb17e}
+h1{font-size:clamp(43px,7vw,76px);line-height:.99;letter-spacing:-.065em;max-width:850px;margin:22px 0}
+h1 span{color:var(--orange)}
+.hero p{font-size:clamp(17px,2.2vw,20px);color:#d0d3d7;max-width:650px;margin:0}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 23px;border-radius:4px;border:1px solid transparent;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.btn-orange{background:var(--orange);color:#fff}.btn-orange:hover{background:#d9570c}
+.btn-dark{background:#101114;color:#fff}
+.section{padding:76px 0}.section h2{font-size:clamp(30px,5vw,48px);line-height:1.05;letter-spacing:-.05em;margin:12px 0 18px}
+.kicker{color:var(--orange)}.intro{color:var(--muted);max-width:650px;font-size:17px}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start;margin-top:32px}
+.contact-card,.form-card{background:#fff;border:1px solid #e6e6e2;border-radius:12px;padding:30px}
+.contact-card h3,.form-card h3{font-size:23px;margin:8px 0 12px;letter-spacing:-.03em}
+.contact-card p{color:var(--muted)}
+label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin:15px 0 6px}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d4d5d2;border-radius:3px;background:#fff;font:inherit;color:var(--ink)}
+textarea{min-height:105px;resize:vertical}
+.form-card button{margin-top:20px}
+.note{font-size:12px;color:#777b81}
+.footer{background:#090a0c;color:#c8c9cc;padding:35px 0 28px;font-size:12px}
+.footer-inner{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap}
+.footer strong{color:#fff;font-size:14px}.footer-note{max-width:570px;color:#999da3}
+.mobile-cta{display:none}
+@media(max-width:760px){
+ .nav{align-items:flex-start;flex-direction:column;padding:13px 0 8px;gap:7px}
+ .links{width:100%;gap:20px;overflow-x:auto;white-space:nowrap;padding:0 0 5px;scrollbar-width:none}
+ .links::-webkit-scrollbar{display:none}.links a{font-size:12px;padding:10px 0 9px}
+ .brand img{width:62px;height:42px}.brand-name{font-size:16px}
+ .hero-inner{padding:58px 0 64px;min-height:410px}
+ .contact-grid{grid-template-columns:1fr;gap:18px}
+ .section{padding:55px 0}.contact-card,.form-card{padding:24px}
+ .footer-inner{flex-direction:column}
+ .mobile-cta{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:60;background:#fff;padding:9px 4%;box-shadow:0 -4px 20px #00000018}
+ .mobile-cta .btn{width:100%;background:var(--orange);color:#fff}
+ .footer{padding-bottom:88px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-  <div class="top">INDEPENDENT iCAUR SALES CONSULTANT · MALAYSIA</div>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="index.html" aria-label="iCAUR BY MR.B home">
-        <img src="icaur-logo.jpg" alt="iCAUR logo" onerror="this.style.display='none'">
-        <span class="brand-name">iCAUR BY MR.B<small>PERSONAL AUTOMOTIVE CONSULTANCY</small></span>
-      </a>
-      <nav class="links" aria-label="Main navigation">
-        <a href="index.html">Home</a><a href="vehicles.html">Vehicles</a><a href="why-icaur.html">Why iCAUR</a><a href="about.html">About Mr.B</a><a class="active" href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="wrap">
-        <div class="eyebrow">LET'S TALK · iCAUR PETALING JAYA</div>
-        <h1>Make your next move with <span class="accent">Mr.B.</span></h1>
-        <p>Whether you're exploring the range, comparing models or ready for a test drive, let's make the next step simple.</p>
-        <div class="btn-row"><a class="btn" data-whatsapp="general" href="#">CHAT WITH MR.B</a><a class="btn secondary" href="#appointment">REQUEST AN APPOINTMENT</a></div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="kicker">HOW CAN I HELP?</div>
-        <h2>Start with what you need.</h2>
-        <p class="intro">Get clear information and personal assistance at every stage of your iCAUR journey.</p>
-        <div class="grid">
-          <article class="tile"><div class="number">01 / EXPLORE</div><h3>Vehicle enquiries</h3><p>Ask about the iCAUR 03, V23 or V27, including features, specifications, colours and available options.</p></article>
-          <article class="tile"><div class="number">02 / EXPERIENCE</div><h3>Book a test drive</h3><p>Arrange a suitable time to experience the vehicle and get a closer look at the details that matter to you.</p></article>
-          <article class="tile"><div class="number">03 / OWNERSHIP</div><h3>Pricing & ownership</h3><p>Discuss current offers, financing, trade-in considerations and the next steps towards ownership.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section contact-band" id="appointment">
-      <div class="wrap split">
-        <div>
-          <div class="kicker">DIRECT CONTACT</div>
-          <h2>Talk to Mr.B directly.</h2>
-          <p class="intro">For the quickest response, send a WhatsApp message. Tell me which model you're interested in and what you'd like to know.</p>
-          <div class="btn-row"><a class="btn" data-whatsapp="general" href="#">CHAT ON WHATSAPP</a></div>
-          <p class="detail"><strong>Contact:</strong> Brandon Norbert · Mr.B</p>
-          <p class="detail"><strong>Location:</strong> iCAUR Petaling Jaya, Malaysia</p>
-          <p class="detail"><strong>WhatsApp:</strong> +60 12-252 3300</p>
-        </div>
-        <form class="panel" id="booking-form">
-          <h3>Request an appointment</h3>
-          <p>Complete the details below. Your message will open in WhatsApp for you to review and send.</p>
-          <label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required>
-          <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your contact number" required>
-          <label for="model">Model of interest</label><select id="model" name="model"><option>iCAUR 03</option><option>iCAUR V23</option><option>iCAUR V27</option><option>Not sure yet</option></select>
-          <label for="date">Preferred date</label><input id="date" name="date" type="date" required>
-          <label for="time">Preferred time</label><select id="time" name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
-          <label for="message">Message (optional)</label><textarea id="message" name="message" placeholder="Tell me what you would like to discuss"></textarea>
-          <div class="btn-row"><button class="btn secondary" type="submit">SEND REQUEST VIA WHATSAPP</button></div>
-          <p class="form-note">This sends a pre-filled WhatsApp message. Your appointment is not confirmed until we reply.</p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <div class="sticky-cta"><a class="btn" data-whatsapp="general" href="#">CHAT WITH MR.B ON WHATSAPP</a></div>
-  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year"></span> <strong>iCAUR BY MR.B</strong></span><span>Independent iCAUR sales consultant · Malaysia</span></div></footer>
-
-  <script>
-    const WHATSAPP_NUMBER = "60122523300";
-    function whatsappLink(message){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);}
-    document.querySelectorAll('[data-whatsapp]').forEach(link=>{
-      link.href=whatsappLink("Hi Mr.B, I would like to enquire about iCAUR vehicles.");
-      link.target="_blank";link.rel="noopener noreferrer";
-    });
-    document.getElementById('booking-form').addEventListener('submit',function(event){
-      event.preventDefault();
-      const data=new FormData(this);
-      const message=[
-        'Hello Mr.B, I would like to request an appointment.',
-        'Name: '+data.get('name'),
-        'Phone: '+data.get('phone'),
-        'Model: '+data.get('model'),
-        'Preferred date: '+data.get('date'),
-        'Preferred time: '+data.get('time'),
-        'Message: '+(data.get('message')||'-')
-      ].join('\n');
-      window.open(whatsappLink(message),'_blank','noopener');
-    });
-    document.getElementById('year').textContent=new Date().getFullYear();
-  </script>
+<div class="top">Independent iCAUR Sales Consultant · Malaysia</div>
+<header class="site-header">
+ <div class="wrap nav">
+  <a class="brand" href="index.html">
+   <img src="icaur-logo.jpg" alt="iCAUR logo">
+   <span class="brand-name">iCAUR BY MR.B<small>PERSONAL AUTOMOTIVE CONSULTANCY</small></span>
+  </a>
+  <nav class="links" aria-label="Main navigation">
+   <a href="index.html">Home</a><a href="vehicles.html">Vehicles</a><a href="why-icaur.html">Why iCAUR</a><a href="about.html">About Mr.B</a><a class="active" href="contact.html">Contact</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero"><div class="wrap hero-inner">
+ <div class="eyebrow">Let's talk · iCAUR Petaling Jaya</div>
+ <h1>Make your next<br>move with <span>Mr.B.</span></h1>
+ <p>Whether you're exploring the range, comparing models or ready for a test drive, let's make the next step simple.</p>
+ <div class="actions">
+  <a class="btn btn-orange" data-whatsapp href="#">Chat with Mr.B</a>
+  <a class="btn btn-dark" href="#appointment">Request an appointment</a>
+ </div>
+</div></section>
+<section class="section"><div class="wrap">
+ <span class="kicker">Direct assistance</span><h2>How can I help?</h2>
+ <p class="intro">Speak with me directly about iCAUR models, vehicle features, viewing arrangements or your next steps.</p>
+ <div class="contact-grid">
+  <div class="contact-card">
+   <span class="kicker">WhatsApp</span><h3>Talk to Mr.B directly.</h3>
+   <p>Send an enquiry or arrange a personal viewing. I'll get back to you through WhatsApp.</p>
+   <a class="btn btn-orange" data-whatsapp href="#">Chat on WhatsApp</a>
+   <p class="note">Brandon Norbert · Mr.B<br>Independent iCAUR Sales Consultant · Malaysia</p>
+  </div>
+  <form class="form-card" id="booking-form">
+   <span class="kicker">Appointment</span><h3 id="appointment">Request a viewing or test drive.</h3>
+   <label for="name">Your name</label><input id="name" name="name" autocomplete="name" required>
+   <label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" required>
+   <label for="model">Model of interest</label><select id="model" name="model"><option>iCAUR 03</option><option>iCAUR V23</option><option>iCAUR V27</option><option>Not sure yet</option></select>
+   <label for="date">Preferred date</label><input id="date" name="date" type="date" required>
+   <label for="time">Preferred time</label><select id="time" name="time"><option>Morning</option><option>Afternoon</option><option>Evening</option></select>
+   <label for="message">Message (optional)</label><textarea id="message" name="message" placeholder="Tell me how I can help."></textarea>
+   <button class="btn btn-dark" type="submit">Send appointment request</button>
+   <p class="note">Your request opens WhatsApp with the details filled in. Your appointment is not confirmed until we reply.</p>
+  </form>
+ </div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner">
+ <div><strong>iCAUR by Mr.B</strong><br>Born to Play.</div>
+ <div class="footer-note">Independent sales consultancy. This is a personal sales consultant website and is not the manufacturer's or official corporate website.</div>
+ <div>© <span id="year"></span> iCAUR by Mr.B</div>
+</div></footer>
+<div class="mobile-cta"><a class="btn" data-whatsapp href="#">Chat with Mr.B on WhatsApp</a></div>
+<script>
+const WHATSAPP_NUMBER="60122523300";
+function whatsappLink(message){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message)}
+document.querySelectorAll("[data-whatsapp]").forEach(el=>{
+ el.href=whatsappLink("Hi Mr.B, I visited iCAUR by Mr.B and would like to know more about the iCAUR range.");
+ el.target="_blank";el.rel="noopener";
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+const form=document.getElementById("booking-form");
+form.addEventListener("submit",function(e){
+ e.preventDefault();const d=new FormData(form);
+ const msg=`Hello Mr.B, I would like to arrange an appointment.\nName: ${d.get("name")}\nPhone: ${d.get("phone")}\nModel: ${d.get("model")}\nPreferred date: ${d.get("date")}\nPreferred time: ${d.get("time")}\nMessage: ${d.get("message")||"-"}`;
+ window.open(whatsappLink(msg),"_blank","noopener");
+});
+</script>
 </body>
 </html>
