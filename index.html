@@ -28,11 +28,12 @@ img{max-width:100%;display:block}
 .links{display:flex;align-items:center;gap:24px;font-size:13px;font-weight:700}
 .links a{padding:30px 0 27px;border-bottom:3px solid transparent}
 .links a:hover,.links a.active{color:var(--orange);border-color:var(--orange)}
-.hero{position:relative;isolation:isolate;overflow:hidden;background-image:linear-gradient(90deg,rgba(10,13,17,.98) 0%,rgba(10,13,17,.82) 38%,rgba(10,13,17,.08) 75%),url('icaur-hero-combined.png');background-size:cover;background-position:center;background-repeat:no-repeat;background-color:#101114;color:#fff}
-.hero:before{content:"";position:absolute;z-index:-1;width:540px;height:540px;border:1px solid #ffffff18;border-radius:50%;right:-180px;top:-170px;box-shadow:0 0 0 45px #ffffff08,0 0 0 95px #ffffff05}
-.hero:after{content:"iCAUR";position:absolute;z-index:-1;right:3%;bottom:-48px;font-size:clamp(100px,20vw,250px);font-weight:900;letter-spacing:-.09em;color:#ffffff08;line-height:1}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#101114;color:#fff}
+.hero-visual{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.hero-visual img{width:100%;height:100%;object-fit:cover;object-position:center 56%}
+.hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,13,17,.78) 0%,rgba(10,13,17,.48) 43%,rgba(10,13,17,.08) 100%)}
 .hero-layout{display:grid;grid-template-columns:1fr;align-items:center;gap:30px;min-height:680px;padding:48px 0 54px}
-.hero-inner{padding:38px 0;max-width:570px;position:relative;z-index:2}
+.hero-inner{padding:38px 0;max-width:570px;position:relative;z-index:2;text-shadow:0 2px 14px #0008}
 .eyebrow,.kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;font-weight:800}
 .eyebrow{color:#ffb17e;display:flex;align-items:center;gap:12px}
 .eyebrow:before{content:"";width:30px;height:2px;background:var(--orange)}
@@ -45,14 +46,6 @@ img{max-width:100%;display:block}
 .btn-primary:hover{background:var(--orange2);transform:translateY(-2px)}
 .btn-outline{border-color:#777d85;color:#fff}
 .btn-outline:hover{border-color:#fff;background:#fff;color:var(--ink)}
-.hero-vehicles{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:center}
-.hero-car{min-width:0;border:1px solid #ffffff22;border-radius:14px;overflow:hidden;background:#191c21;box-shadow:0 18px 45px #0006}
-.hero-car img{width:100%;height:clamp(170px,22vw,270px);object-fit:cover}
-.hero-car.v23{background:#f2f2f0}
-.hero-car.v23 img{object-fit:contain}
-.hero-car span{display:block;padding:10px 12px;color:#fff;font-size:10px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;background:#101114}
-.hero-note{grid-column:1/-1;margin-top:0;color:#aeb2b8;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
-.hero-note span{color:var(--orange);padding:0 8px}
 .trust-strip{background:#fff;border-bottom:1px solid #e7e7e3}
 .trust-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:20px 0;gap:20px}
 .trust-item{font-size:12px;font-weight:700;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
@@ -104,10 +97,12 @@ h2{font-size:clamp(32px,5vw,51px);line-height:1.02;letter-spacing:-.055em;margin
  .links a{font-size:12px;padding:10px 0 9px}
  .brand img{width:62px;height:42px}
  .brand-name{font-size:16px}
- .hero{background-position:62% center;background-image:linear-gradient(90deg,rgba(10,13,17,.98) 0%,rgba(10,13,17,.88) 52%,rgba(10,13,17,.24) 100%),url('icaur-hero-combined.png')}
- .hero-layout{min-height:700px;padding:30px 0 38px}
- .hero-inner{padding:55px 0 55px;max-width:520px}
- .hero:before{width:360px;height:360px;right:-190px;top:-80px}
+ .hero-visual{position:relative;inset:auto;z-index:0;width:100%;height:auto;overflow:hidden;background:#101114}
+ .hero-visual img{width:100%;height:auto;object-fit:contain;object-position:center;display:block}
+ .hero-visual:after{display:none}
+ .hero-layout{min-height:0;padding:12px 0 38px}
+ .hero-inner{padding:24px 0 24px;max-width:520px}
+ .hero h1{font-size:clamp(43px,11vw,62px)}
  .section{padding:58px 0}
  .model-grid,.feature-layout{grid-template-columns:1fr}
  .model-grid{gap:13px;margin-top:27px}
