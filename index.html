@@ -58,10 +58,10 @@ h2{font-size:clamp(32px,5vw,51px);line-height:1.02;letter-spacing:-.055em;margin
 .model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin-top:36px}
 .model-card{background:#fff;border:1px solid #e6e6e2;border-radius:var(--radius);overflow:hidden;transition:transform .22s,border-color .22s,box-shadow .22s}
 .model-card:hover{transform:translateY(-5px);border-color:#f5a16d;box-shadow:0 15px 35px #11111112}
-.model-top{height:180px;background:linear-gradient(140deg,#17191d,#30343b);color:#fff;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
-.model-top:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff20;border-radius:50%;right:-35px;top:-80px;box-shadow:0 0 0 25px #ffffff08,0 0 0 55px #ffffff05}
+.model-top{height:220px;background:linear-gradient(140deg,#f7f7f5,#e9e9e5);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:10px 16px}
+.model-top:before{content:"";position:absolute;width:190px;height:190px;border:1px solid #00000008;border-radius:50%;right:-35px;top:-80px;box-shadow:0 0 0 25px #00000004,0 0 0 55px #00000003}
 .model-top:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--orange)}
-.model-top strong{font-size:clamp(28px,4vw,40px);letter-spacing:-.06em;position:relative;z-index:1}
+.model-top strong{display:none}.model-top img{width:100%;height:100%;object-fit:contain;position:relative;z-index:1}
 .model-body{padding:24px}
 .model-body h3{font-size:21px;margin:0 0 7px}
 .model-body p{font-size:13px;color:#70757c;min-height:42px;margin:0 0 19px}
@@ -106,7 +106,7 @@ h2{font-size:clamp(32px,5vw,51px);line-height:1.02;letter-spacing:-.055em;margin
  .section{padding:58px 0}
  .model-grid,.feature-layout{grid-template-columns:1fr}
  .model-grid{gap:13px;margin-top:27px}
- .model-top{height:135px}
+ .model-top{height:170px}
  .model-body p{min-height:0}
  .feature-layout{gap:30px}
  .cta-panel{align-items:flex-start;flex-direction:column;padding:28px 25px}
@@ -166,8 +166,8 @@ h2{font-size:clamp(32px,5vw,51px);line-height:1.02;letter-spacing:-.055em;margin
     <p class="intro">Explore the iCAUR 03, iCAUR V23 and iCAUR V27. Ask Mr.B about specifications, availability, promotions and arranging a viewing.</p>
    </div>
    <div class="model-grid">
-    <a class="model-card" href="vehicles.html"><div class="model-top"><strong>iCAUR 03</strong></div><div class="model-body"><h3>iCAUR 03</h3><p>Explore the model, features and ownership details.</p><span class="text-link">Discover the 03 →</span></div></a>
-    <a class="model-card" href="vehicles.html"><div class="model-top"><strong>iCAUR V23</strong></div><div class="model-body"><h3>iCAUR V23</h3><p>Get to know the distinctive electric adventure SUV.</p><span class="text-link">Discover the V23 →</span></div></a>
+    <a class="model-card" href="vehicles.html"><div class="model-top"><img src="icaur-03-card.png" alt="White iCAUR 03"></div><div class="model-body"><h3>iCAUR 03</h3><p>Explore the model, features and ownership details.</p><span class="text-link">Discover the 03 →</span></div></a>
+    <a class="model-card" href="vehicles.html"><div class="model-top"><img src="icaur-v23-card.png" alt="Orange iCAUR V23"></div><div class="model-body"><h3>iCAUR V23</h3><p>Get to know the distinctive electric adventure SUV.</p><span class="text-link">Discover the V23 →</span></div></a>
     <a class="model-card" href="vehicles.html"><div class="model-top"><strong>iCAUR V27</strong></div><div class="model-body"><h3>iCAUR V27</h3><p>Explore the model and request the latest information.</p><span class="text-link">Discover the V27 →</span></div></a>
    </div>
   </div>
